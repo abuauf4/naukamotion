@@ -7,6 +7,16 @@ const nextConfig: NextConfig = {
       { source: "/api/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] },
     ];
   },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.motion.nauka.id" }],
+        destination: "https://motion.nauka.id/:path*",
+        permanent: true,
+      },
+    ];
+  },
   images: {
     loader: "custom",
     loaderFile: "./src/lib/image-loader.ts",
