@@ -181,10 +181,15 @@ export function MotionHomeHero({ locale }: { locale: Locale }) {
               <h1
                 aria-label={
                   id
-                    ? "Nauka Motion — jasa pembuatan website dan aplikasi"
-                    : "Nauka Motion — website and app development"
+                    ? "Jasa Pembuatan Website & Aplikasi Android — Nauka Motion"
+                    : "Website & Android App Development Services — Nauka Motion"
                 }
               >
+                <span className="sr-only">
+                  {id
+                    ? "Jasa Pembuatan Website & Aplikasi Android — Nauka Motion"
+                    : "Website & Android App Development Services — Nauka Motion"}
+                </span>
                 <m.span
                   className={styles.nauka}
                   style={reduce ? undefined : { x: naukaX, y: naukaY }}
